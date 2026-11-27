@@ -25,3 +25,6 @@ env/
 # System
 .DS_Store
 Thumbs.db
+
+# LAB_04 dataset
+LAB_04/data/
